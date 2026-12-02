@@ -1,0 +1,11 @@
+{
+  "versionCode": 12001,
+  "versionName": "1.20.1",
+  "apk": "https://raw.githubusercontent.com/matisseduffield/bureau-releases/main/Bureau-v1.20.1.apk",
+  "size": 463040,
+  "sha256": "6c5e515c3dee362cc18c9c840872d366619da05735820c0f7eb28d073ca53199",
+  "publishedAt": "2026-12-02T12:14:14Z",
+  "notes": [
+    "A new icon"
+  ]
+}
